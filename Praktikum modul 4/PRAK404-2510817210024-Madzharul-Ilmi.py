@@ -30,10 +30,11 @@ while (keluar == 0):
             print(f"Hasil pembagian antara {nilai_pertama:.2f} dengan {nilai_kedua:.2f} adalah {nilai_pertama / nilai_kedua:.2f}")
 
         case 5:
-            print("Terimakasih, telah menggunakan kalkulator DENNYSIGMANONCHALANT")
+            print("Terimakasih, telah menggunakan kalkulator Madzharul Ilmi")
             keluar = True
 
         case _:
             print("Input anda salah, silahkan coba lagi")
 
     print()
+
