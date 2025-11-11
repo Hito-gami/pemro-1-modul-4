@@ -42,7 +42,7 @@ int main () {
                 printf("Hasil pembagian antara %.2f dengan %.2f adalah %.2f", nilai_pertama, nilai_kedua, (nilai_pertama / nilai_kedua));
                 break;
             case 5:
-                printf("Terimakasih, telah menggunakan kalkulator DENNYSIGMANONCHALANT");
+                printf("Terimakasih, telah menggunakan kalkulator Madzharul Ilmi");
                 keluar = 1;
                 break;
             
@@ -53,3 +53,4 @@ int main () {
         printf("\n");
     }
 }
+
